@@ -72,3 +72,76 @@ button:hover {
 button:hover .nombre-espanol-regresar {
     color: white;
 }
+/* estilos para las imágenes de fondo de os botones */
+#contenedorJuegos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+#contenedorJuegos > div {
+    position: relative;
+    width: 300px;
+    height: 400px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: url('../img/figura8.webp') center / cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 20px;
+}
+
+#contenedorJuegos > div::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(70, 130, 180, 0.5), rgba(0, 0, 0, 0.6));
+}
+
+#contenedorJuegos > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+#contenedorJuegos button {
+    position: relative;
+    z-index: 1;
+    min-height: 50px;
+    padding: 10px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    background-color: rgba(245, 245, 220, 0.95);
+}
+
+#contenedorJuegos button:hover {
+    background-color: goldenrod;
+}
+
+.nombre-chatino {
+    font-size: 17px;
+    color: #2b2b2b;
+}
+
+.nombre-espanol {
+    font-size: 12px;
+    font-weight: 400;
+    color: #555;
+}
+
+#contenedorJuegos button:hover .nombre-espanol {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    #contenedorJuegos > div {
+        width: 250px;
+        height: 300px;
+    }
+}

@@ -1,0 +1,88 @@
+body {
+    background-color: #2b2b2b;
+    color: #e0e0e0;
+    font-family: Georgia, 'Times New Roman', serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: goldenrod;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.titulo-chatino { font-size: 35px; }
+
+.titulo-espanol {
+    font-size: 18px;
+    font-weight: 400;
+    color: #b8891f;
+}
+
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.carta {
+    min-height: 110px;
+    border: 2px solid goldenrod;
+    border-radius: 10px;
+    background-color: #3a3a3a;
+    color: goldenrod;
+    font-family: inherit;
+    font-size: 28px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+    padding: 6px;
+}
+
+.carta.volteada {
+    background-color: beige;
+    color: #2b2b2b;
+    font-size: 17px;
+}
+
+.carta.encontrada {
+    background-color: goldenrod;
+    color: #2b2b2b;
+    cursor: default;
+}
+
+.acciones {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#btnReiniciar, .btn {
+    background-color: beige;
+    color: #2b2b2b;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#btnReiniciar:hover, .btn:hover {
+    background-color: goldenrod;
+    color: white;
+}
+
+@media (max-width: 500px) {
+    #tablero { grid-template-columns: repeat(3, 1fr); }
+    .carta { min-height: 90px; }
+    .carta.volteada { font-size: 15px; }
+}
